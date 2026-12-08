@@ -8,6 +8,12 @@ application:
   type: edge
   envs: [staging, qa, preprod, prod]
   versions:
+    5.1.750:
+      summary: |
+        Reader 0.4.0 scans QR or barcode zones on the original camera; unzoned readers stay full-frame.
+        Report each accepted symbol location and emit numbered evidence pages; per-value rearm is unchanged.
+        Pair with BE 3.54.8 and FE 1.5.30 for zone editing, preview and paged evidence in Events.
+
     5.1.740:
       summary: |
         Reader 0.3.0 adds optional Code 128 recovery on cropped cameras; off by default.

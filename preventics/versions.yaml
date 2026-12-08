@@ -9,6 +9,16 @@ application:
   envs: [staging, qa, preprod, prod]
 
   versions:
+    3.28.98:
+      backend:
+        image: aixpand/backend:release-3.54.8
+      frontend:
+        image: aixpand/investigator:banksight-1.5.30
+      summary: |
+        Update the shared Events viewer to handle paged or incomplete recognition evidence.
+        PostgreSQL records per-location observations and page counts; Oracle raw-data policy is unchanged.
+        Reader zone authoring remains Optizone-specific; this release does not enable it in Preventics.
+
     3.28.97:
       backend:
         image: aixpand/backend:release-3.54.7

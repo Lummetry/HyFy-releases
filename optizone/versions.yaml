@@ -9,6 +9,16 @@ application:
   envs: [staging, qa, preprod, prod]
 
   versions:
+    3.28.98:
+      backend:
+        image: aixpand/backend:release-3.54.8
+      frontend:
+        image: aixpand/investigator:optizone-1.5.30
+      summary: |
+        Draw QR or barcode zones on the existing camera; readers without a saved zone stay full-frame.
+        New readers need a zone bound to the camera raster and verified E2 support (5.1.741+ in 5.1).
+        Preview shows the first evidence page; Events orders stored pages and flags incomplete transfers.
+
     3.28.97:
       backend:
         image: aixpand/backend:release-3.54.7
