@@ -9,6 +9,17 @@ application:
   envs: [staging, qa, preprod, prod]
 
   versions:
+    3.28.99:
+      backend:
+        image: aixpand/backend:release-3.54.9
+      frontend:
+        image: aixpand/investigator:optizone-1.5.31
+      summary: |
+        Fix QR/barcode evidence uploads and reopening saved reader zones during concurrent reads.
+        Add camera weighing setup and tenant-scoped visit history in the car registry.
+        Before enabling weighing, apply migration 1796688000000 (PostgreSQL) or 1796688000001 (Oracle).
+        Keep weighing disabled on E2 5.1.750; it lacks the vehicle load check plugin.
+
     3.28.98:
       backend:
         image: aixpand/backend:release-3.54.8
