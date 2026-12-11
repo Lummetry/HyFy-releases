@@ -9,6 +9,16 @@ application:
   envs: [staging, qa, preprod, prod]
 
   versions:
+    3.28.101:
+      backend:
+        image: aixpand/backend:release-3.54.11
+      frontend:
+        image: aixpand/investigator:optizone-1.5.32
+      summary: |
+        Add read-only fleet diagnostics under Settings > Admin Checks for superadmins.
+        Compare engine heartbeats with the supervisor inventory across two reads 30 seconds apart.
+        Missing or stale evidence is not zero traffic. No migration or edge update is required.
+
     3.28.100:
       backend:
         image: aixpand/backend:release-3.54.10
