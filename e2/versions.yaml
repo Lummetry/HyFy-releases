@@ -8,6 +8,12 @@ application:
   type: edge
   envs: [staging, qa, preprod, prod]
   versions:
+    5.1.780:
+      summary: |
+        Add vehicle weighing using the plugin's image and inference inputs; frame counters are optional.
+        Restore shared FFmpeg and LMS capture behavior; visit times reflect plugin observation time.
+        QR/barcode reader 0.4.1 keeps decoded values above the image and one runtime line below.
+
     5.1.750:
       summary: |
         Reader 0.4.0 scans QR or barcode zones on the original camera; unzoned readers stay full-frame.

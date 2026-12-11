@@ -9,6 +9,17 @@ application:
   envs: [staging, qa, preprod, prod]
 
   versions:
+    3.28.100:
+      backend:
+        image: aixpand/backend:release-3.54.10
+      frontend:
+        image: aixpand/investigator:banksight-1.5.31
+      summary: |
+        Vehicle weighing accepts VideoStream, CropMetaStream and VideoFile camera sources.
+        Lane setup keeps the configured camera URL and decoder; the frontend is unchanged.
+        Before enabling weighing, deploy compatible E2 and apply the weighing migration:
+        1796688000000 on PostgreSQL or 1796688000001 on Oracle.
+
     3.28.99:
       backend:
         image: aixpand/backend:release-3.54.9
