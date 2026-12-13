@@ -9,6 +9,17 @@ application:
   envs: [staging, qa, preprod, prod]
 
   versions:
+    3.28.102:
+      backend:
+        image: aixpand/backend:release-3.54.12
+      frontend:
+        image: aixpand/investigator:banksight-1.5.33
+      summary: |
+        Admin Checks can inspect one E2 and tenant for enrolment and AI Assessment evidence.
+        CAVI activity is local to the backend replica; stored results do not prove delivery.
+        No migration or edge upgrade is required for these read-only diagnostics.
+        The optional barcode-type preference needs E2 5.1.781+ in the 5.1 series; 5.1.780 lacks it.
+
     3.28.101:
       backend:
         image: aixpand/backend:release-3.54.11
