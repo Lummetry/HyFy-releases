@@ -8,6 +8,12 @@ application:
   type: edge
   envs: [staging, qa, preprod, prod]
   versions:
+    5.1.800:
+      summary: |
+        Reader 0.5.0 supports a preferred barcode type without excluding other non-QR formats.
+        Preserve decoded reads and their original evidence when the frame counter resets.
+        Vehicle weighing distinguishes insufficient time or frames from a missing scale reply.
+
     5.1.780:
       summary: |
         Add vehicle weighing using the plugin's image and inference inputs; frame counters are optional.

@@ -9,6 +9,17 @@ application:
   envs: [staging, qa, preprod, prod]
 
   versions:
+    3.28.103:
+      backend:
+        image: aixpand/backend:release-3.54.13
+      frontend:
+        image: aixpand/investigator:banksight-1.5.34
+      summary: |
+        Keep the saved QR or Barcode mode when editing only the scan interval.
+        Keep healthy readers editable after camera searches or a failed read of another plugin.
+        Reset invalid barcode preferences to Automatic on older engines without losing the zone.
+        Pair with E2 5.1.800 to select a preferred barcode type.
+
     3.28.102:
       backend:
         image: aixpand/backend:release-3.54.12
