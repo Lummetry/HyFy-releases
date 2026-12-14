@@ -9,6 +9,17 @@ application:
   envs: [staging, qa, preprod, prod]
 
   versions:
+    3.28.104:
+      backend:
+        image: aixpand/backend:release-3.54.14
+      frontend:
+        image: aixpand/investigator:banksight-1.5.35
+      summary: |
+        Deploy BE before FE. No database migration is required.
+        Superadmins can close a verified AI Assessment rejection after correcting signer access.
+        A timeout is not a rejection. Closure checks runtime absence and ownership.
+        Closure preserves results and sends no E2 command. Use Enable separately to deploy.
+
     3.28.103:
       backend:
         image: aixpand/backend:release-3.54.13
