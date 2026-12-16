@@ -9,6 +9,17 @@ application:
   envs: [staging, qa, preprod, prod]
 
   versions:
+    3.28.106:
+      backend:
+        image: aixpand/backend:release-3.54.17
+      frontend:
+        image: aixpand/investigator:optizone-1.5.37
+      summary: |
+        AI Assessment enrolls verified installations in place without a 24-hour wait or re-enable.
+        Pause CAVI submissions and stop old dispatchers. Keep result consumers and Redis online.
+        Preserve the DB and E2 volume. Reconcile missing legacy state before enrollment.
+        Verify both queues and a recent sweep in Admin Checks before resuming submissions.
+
     3.28.105:
       backend:
         image: aixpand/backend:release-3.54.16
