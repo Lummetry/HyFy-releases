@@ -9,6 +9,17 @@ application:
   envs: [staging, qa, preprod, prod]
 
   versions:
+    3.28.105:
+      backend:
+        image: aixpand/backend:release-3.54.16
+      frontend:
+        image: aixpand/investigator:banksight-1.5.37
+      summary: |
+        AI Assessment adds private history and per-role queues. Capture defaults on.
+        Pause CAVI, drain legacy traffic and wait 24 hours after the last confirmed settlement.
+        Stop old workers. Apply history then jobs migrations before BE rollout; deploy FE last.
+        Verify persistent E2 5.1.850 storage. Only legacy AI Assessment needs Disable then Enable.
+
     3.28.104:
       backend:
         image: aixpand/backend:release-3.54.14

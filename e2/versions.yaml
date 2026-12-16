@@ -8,6 +8,13 @@ application:
   type: edge
   envs: [staging, qa, preprod, prod]
   versions:
+    5.1.850:
+      summary: |
+        Core 7.7.375 and Ratio1 SDK 3.5.80 distinguish MQTT delivery from heartbeat processing.
+        Preserve the private E2 volume for AI Assessment queue recovery and verify cleanup on upgrade.
+        Capture and input echo default on. The last recovery record per plugin persists until replaced.
+        Barcode evidence shows focus; LMS frame numbers continue across reconnects.
+
     5.1.800:
       summary: |
         Reader 0.5.0 supports a preferred barcode type without excluding other non-QR formats.
