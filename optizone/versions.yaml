@@ -9,6 +9,17 @@ application:
   envs: [staging, qa, preprod, prod]
 
   versions:
+    3.28.107:
+      backend:
+        image: aixpand/backend:release-3.54.18
+      frontend:
+        image: aixpand/investigator:optizone-1.5.38
+      summary: |
+        Superadmins can view retained AI Assessment history when E2 is offline.
+        Each read checks current ownership and confirmed enablement. Retention is unchanged.
+        Delayed status keeps the selected tab but blocks edits until recovery.
+        Deploy BE before FE. Settings still require fresh E2 status.
+
     3.28.106:
       backend:
         image: aixpand/backend:release-3.54.17
