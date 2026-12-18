@@ -8,6 +8,13 @@ application:
   type: edge
   envs: [staging, qa, preprod, prod]
   versions:
+    5.1.860:
+      summary: |
+        AI Assessment alert classification uses UTC calendar features when both
+        TIMESTAMP and HISTORY.TIMESTAMPS are present. History must be ordered
+        and precede the target. Without the pair, only numeric features are scored.
+        Anomaly scoring and input echo are unchanged.
+
     5.1.850:
       summary: |
         Core 7.7.375 and Ratio1 SDK 3.5.80 distinguish MQTT delivery from heartbeat processing.

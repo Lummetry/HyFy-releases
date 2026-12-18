@@ -9,6 +9,17 @@ application:
   envs: [staging, qa, preprod, prod]
 
   versions:
+    3.28.108:
+      backend:
+        image: aixpand/backend:release-3.54.20
+      frontend:
+        image: aixpand/investigator:optizone-1.5.39
+      summary: |
+        AI Assessment history separates requests, E2 summaries and unassigned metadata.
+        Missing Redis records no longer block queue enrollment. Check uncertain requests before retrying.
+        Apply PostgreSQL 1797465600000 or Oracle 1797465600001 before starting BE.
+        Stop old publishers before handover. Deploy BE before FE.
+
     3.28.107:
       backend:
         image: aixpand/backend:release-3.54.18
