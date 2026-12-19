@@ -9,6 +9,16 @@ application:
   envs: [staging, qa, preprod, prod]
 
   versions:
+    3.28.109:
+      backend:
+        image: aixpand/backend:release-3.54.21
+      frontend:
+        image: aixpand/investigator:banksight-1.5.39
+      summary: |
+        CAVI receives Romanian NucleuAI messages for AI Assessment refusals and queue notices.
+        A failed status lookup does not mean the analysis was never sent.
+        Use the existing codes for routing. Stored replies retain their original wording.
+
     3.28.108:
       backend:
         image: aixpand/backend:release-3.54.20

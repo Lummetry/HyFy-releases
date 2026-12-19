@@ -8,6 +8,12 @@ application:
   type: edge
   envs: [staging, qa, preprod, prod]
   versions:
+    5.1.880:
+      summary: |
+        AI Assessment adds Romanian NucleuAI text to new results and errors.
+        SUCCESS and INSUFFICIENT_DATA use RESULT.message, errors use ERROR.message.
+        Older results may omit the message. Codes, decisions and stored replies are unchanged.
+
     5.1.860:
       summary: |
         AI Assessment alert classification uses UTC calendar features when both
