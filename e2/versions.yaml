@@ -8,6 +8,13 @@ application:
   type: edge
   envs: [staging, qa, preprod, prod]
   versions:
+    5.1.890:
+      summary: |
+        VAC 01, 02 and EXT 01 add Turkish, Bulgarian and Ukrainian plate formats.
+        Ambiguous list matches and one-character near misses suppress actions.
+        Events retain the original reading in RAW_PLATE. Check site filters and list overlaps.
+        Test labeled passages with equipment disconnected before enabling commands.
+
     5.1.880:
       summary: |
         AI Assessment adds Romanian NucleuAI text to new results and errors.

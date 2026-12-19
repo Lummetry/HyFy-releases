@@ -9,6 +9,17 @@ application:
   envs: [staging, qa, preprod, prod]
 
   versions:
+    3.28.110:
+      backend:
+        image: aixpand/backend:release-3.54.22
+      frontend:
+        image: aixpand/investigator:banksight-1.5.40
+      summary: |
+        VAC list editing and CSV import support single-line Turkish, Bulgarian and Ukrainian plates.
+        Review conflicting memberships and legacy spellings. Re-import previously skipped CSV rows.
+        Explicit format filters still apply. Deploy E2 5.1.890 before enabling new formats.
+        Test with equipment disconnected before enabling commands.
+
     3.28.109:
       backend:
         image: aixpand/backend:release-3.54.21
