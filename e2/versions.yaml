@@ -8,6 +8,13 @@ application:
   type: edge
   envs: [staging, qa, preprod, prod]
   versions:
+    5.1.910:
+      summary: |
+        VAC 01, 02 and EXT 01 use current plate formats for four exact legacy defaults.
+        Set STRICT_LP_FORMATS to true before upgrading to keep an intentional restriction.
+        Review list and default commands before rollout. Newly accepted plates can trigger them.
+        Custom formats and stored settings remain unchanged.
+
     5.1.900:
       summary: |
         AI Assessment reports similar alert counts and recency in Romanian.
