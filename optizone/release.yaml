@@ -8,7 +8,7 @@ application:
     version: 3.28.110
   - info: Preprod
     name: preprod
-    version: 3.28.103
+    version: 3.28.110
   - info: Prod
     name: prod
     version: 3.28.91
