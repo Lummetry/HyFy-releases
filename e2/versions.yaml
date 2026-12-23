@@ -8,6 +8,13 @@ application:
   type: edge
   envs: [staging, qa, preprod, prod]
   versions:
+    5.1.920:
+      summary: |
+        Core 7.7.377 replaces recursive MinIO scans with stored usage snapshots.
+        Reporting defaults to inactive. Stop old scanners and select one reporter per store.
+        Verify SDK support and configure trusted TLS and dedicated usage credentials.
+        Keep quota alerts disabled until reporting and alert transitions are verified.
+
     5.1.910:
       summary: |
         VAC 01, 02 and EXT 01 use current plate formats for four exact legacy defaults.
